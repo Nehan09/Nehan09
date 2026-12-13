@@ -1,5 +1,14 @@
-# 💫 About Me:
-# 👋 Hey, I'm Nehan<br><br>I'm a **Computer Science Engineering student in my 3rd year**, interested in software development, problem solving, and building practical solutions to real-world problems.<br><br>I enjoy learning by actually **building things** — whether it's a small programming project, a web application, an AI/ML-based system, or experimenting with a new technology.<br><br>## 💻 What I Work With<br><br>- **Languages:** Java, Python, JavaScript, C<br>- **Web Development:** HTML, CSS, JavaScript, React, Node.js, Express<br>- **Databases:** MySQL, MongoDB, SQLite, Oracle<br>- **Core CS:** DSA, OOP, DBMS, OS, Computer Networks<br>- **Tools:** Git, GitHub, VS Code<br><br>## 🚀 Interests<br><br>- Software Development<br>- Data Structures & Algorithms<br>- Artificial Intelligence & Machine Learning<br>- Full-Stack Development<br>- Building practical products and prototypes<br>- Hackathons and problem solving<br><br>## 📚 Currently<br><br>I'm focused on improving my **DSA and problem-solving skills**, writing better and more efficient code, and gaining hands-on experience through projects, hackathons, and experimentation.<br><br>I'm still exploring different areas of Computer Science, but my goal is simple:<br><br>> **Keep learning. Keep building. Turn ideas into something useful.**<br>
+👋 Hey, I'm Nehan
+
+🎓 3rd Year CSE Student | 💻 Developer | 🚀 Tech Enthusiast
+
+Interested in Software Development, DSA, AI/ML & Full-Stack Development.
+
+Tech Stack: Java • Python • JavaScript • C • React • Node.js • MongoDB • MySQL
+
+🌱 Currently learning, building projects, and improving my problem-solving skills.
+
+Keep learning. Keep building.
 
 
 ## 🌐 Socials:
